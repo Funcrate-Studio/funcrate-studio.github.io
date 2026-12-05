@@ -1,3 +1,4 @@
+
 const DEVELOPER_INFO = {
   studioName: "Funcrate Studio",
   shortBadge: "FS",
@@ -80,16 +81,6 @@ const GAMES = [
     description: "Test your knowledge with multiple questions in this browser quiz game — answer 2 correctly to earn a key.",
     iconUrl: "https://img.itch.zone/aW1hZ2UvMTI1NDY0Ni83MzEwODYwLnBuZw==/347x500/%2BuXAX%2B.png",
     url: "https://funcratestudio.itch.io/quiz-game",
-    buttonText: "Play in Browser (itch.io) →",
-    featured: false
-  },
-  {
-    title: "Fall Shooter",
-    platform: "itch.io",
-    category: "Shooter",
-    description: "Fast-paced browser shooter game by Funcrate Studio.",
-    iconUrl: "",
-    url: "https://funcratestudio.itch.io/test",
     buttonText: "Play in Browser (itch.io) →",
     featured: false
   },
